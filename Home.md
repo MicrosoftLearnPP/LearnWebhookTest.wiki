@@ -1,3 +1,1 @@
-{
-  "name" : "Testing Webhook"
-}
+Testing Webhook
